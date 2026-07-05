@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1775587969854,
+      "tag": "0000_woozy_luke_cage",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1775588116123,
+      "tag": "0001_elite_living_tribunal",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1775688530395,
+      "tag": "0002_curly_leo",
+      "breakpoints": true
+    }
+  ]
+}

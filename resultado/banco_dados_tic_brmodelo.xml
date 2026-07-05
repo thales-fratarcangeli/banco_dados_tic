@@ -1,0 +1,1768 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MER>
+	<Informacoes>
+		<Posicao Left="0" Top="0"/>
+		<TotalItens Valor="120"/>
+		<Tipo Valor="CONCEITUAL"/>
+		<Versao Valor="2.0.0"/>
+		<Autor Valor="banco_dados_tic"/>
+		<Observacao Valor="MER decomposto: max 4 atributos/entidade (diretrizes TIC). Extensoes 1:1."/>
+		<Template>
+			<CAMPOS/>
+			<TIPOS/>
+			<COMPLEMENTO_CAMPOS/>
+			<COMPLEMENTO_TABELAS/>
+			<DDL>
+				<CTab_A>CREATE TABLE *$nome_tabela</CTab_A>
+				<CTab_B> (</CTab_B>
+				<CTab_Compl>*$compl_tabela</CTab_Compl>
+				<CTab_C>)*$separador*$
+</CTab_C>
+				<CCamp>*$nome_campo *$tipo_campo *$compl_campo</CCamp>
+				<Pk_inTab>-1</Pk_inTab>
+				<Fk_inTab>-1</Fk_inTab>
+				<Const_Nomear>0</Const_Nomear>
+				<CConst_Nome>*$nome_tabela_*$envol_campo</CConst_Nome>
+				<Separador/>
+			</DDL>
+		</Template>
+	</Informacoes>
+	<Entidades>
+		<Entidade nome="Usuario" id="1">
+			<Left Valor="40"/>
+			<Top Valor="40"/>
+			<Width Valor="140"/>
+			<Height Valor="72"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos>
+				<Atributo nome="id" id="1000">
+					<Left Valor="95"/>
+					<Top Valor="100"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>PK</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="-1"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="1001"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="1">
+							<MostraCardinalidade Valor="0" Card_id="10000"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="openId" id="1010">
+					<Left Valor="95"/>
+					<Top Valor="118"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>unico OAuth</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="VARCHAR(64)"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="1011"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="1">
+							<MostraCardinalidade Valor="0" Card_id="10010"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="email" id="1020">
+					<Left Valor="95"/>
+					<Top Valor="136"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="0"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="VARCHAR(320)"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="1021"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="1">
+							<MostraCardinalidade Valor="0" Card_id="10020"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="role" id="1030">
+					<Left Valor="95"/>
+					<Top Valor="154"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="ENUM user|admin"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="1031"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="1">
+							<MostraCardinalidade Valor="0" Card_id="10030"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+			</Atributos>
+			<AtributosOcultos/>
+			<Dicionario/>
+			<Nula Valor="0"/>
+			<Observacao/>
+			<Futuro/>
+			<Anexos/>
+			<AutoRelacoes AutoRelacionado="0"/>
+			<Especializacoes ehEsp="0"/>
+		</Entidade>
+		<Entidade nome="PerfilUsuario" id="2">
+			<Left Valor="40"/>
+			<Top Valor="220"/>
+			<Width Valor="140"/>
+			<Height Valor="72"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos>
+				<Atributo nome="idUsuario" id="2000">
+					<Left Valor="95"/>
+					<Top Valor="100"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>FK Usuario.PK</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="-1"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="2001"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="2">
+							<MostraCardinalidade Valor="0" Card_id="11000"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="nome" id="2010">
+					<Left Valor="95"/>
+					<Top Valor="118"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="0"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TEXT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="2011"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="2">
+							<MostraCardinalidade Valor="0" Card_id="11010"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="loginMethod" id="2020">
+					<Left Valor="95"/>
+					<Top Valor="136"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="0"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="VARCHAR(64)"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="2021"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="2">
+							<MostraCardinalidade Valor="0" Card_id="11020"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+			</Atributos>
+			<AtributosOcultos/>
+			<Dicionario/>
+			<Nula Valor="0"/>
+			<Observacao/>
+			<Futuro/>
+			<Anexos/>
+			<AutoRelacoes AutoRelacionado="0"/>
+			<Especializacoes ehEsp="0"/>
+		</Entidade>
+		<Entidade nome="UsuarioAuditoria" id="3">
+			<Left Valor="40"/>
+			<Top Valor="400"/>
+			<Width Valor="140"/>
+			<Height Valor="72"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos>
+				<Atributo nome="idUsuario" id="3000">
+					<Left Valor="95"/>
+					<Top Valor="100"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>FK Usuario.PK</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="-1"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="3001"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="3">
+							<MostraCardinalidade Valor="0" Card_id="12000"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="createdAt" id="3010">
+					<Left Valor="95"/>
+					<Top Valor="118"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TIMESTAMP"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="3011"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="3">
+							<MostraCardinalidade Valor="0" Card_id="12010"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="updatedAt" id="3020">
+					<Left Valor="95"/>
+					<Top Valor="136"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TIMESTAMP"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="3021"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="3">
+							<MostraCardinalidade Valor="0" Card_id="12020"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="lastSignedIn" id="3030">
+					<Left Valor="95"/>
+					<Top Valor="154"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TIMESTAMP"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="3031"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="3">
+							<MostraCardinalidade Valor="0" Card_id="12030"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+			</Atributos>
+			<AtributosOcultos/>
+			<Dicionario/>
+			<Nula Valor="0"/>
+			<Observacao/>
+			<Futuro/>
+			<Anexos/>
+			<AutoRelacoes AutoRelacionado="0"/>
+			<Especializacoes ehEsp="0"/>
+		</Entidade>
+		<Entidade nome="Pedido" id="4">
+			<Left Valor="320"/>
+			<Top Valor="40"/>
+			<Width Valor="140"/>
+			<Height Valor="72"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos>
+				<Atributo nome="id" id="4000">
+					<Left Valor="95"/>
+					<Top Valor="100"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>PK</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="-1"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="4001"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="4">
+							<MostraCardinalidade Valor="0" Card_id="13000"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="code" id="4010">
+					<Left Valor="95"/>
+					<Top Valor="118"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>unico</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="VARCHAR(64)"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="4011"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="4">
+							<MostraCardinalidade Valor="0" Card_id="13010"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="clientName" id="4020">
+					<Left Valor="95"/>
+					<Top Valor="136"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="VARCHAR(255)"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="4021"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="4">
+							<MostraCardinalidade Valor="0" Card_id="13020"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="status" id="4030">
+					<Left Valor="95"/>
+					<Top Valor="154"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="ENUM pedido"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="4031"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="4">
+							<MostraCardinalidade Valor="0" Card_id="13030"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+			</Atributos>
+			<AtributosOcultos/>
+			<Dicionario/>
+			<Nula Valor="0"/>
+			<Observacao/>
+			<Futuro/>
+			<Anexos/>
+			<AutoRelacoes AutoRelacionado="0"/>
+			<Especializacoes ehEsp="0"/>
+		</Entidade>
+		<Entidade nome="PedidoMetadados" id="5">
+			<Left Valor="320"/>
+			<Top Valor="220"/>
+			<Width Valor="140"/>
+			<Height Valor="72"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos>
+				<Atributo nome="idPedido" id="5000">
+					<Left Valor="95"/>
+					<Top Valor="100"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>FK Pedido.PK</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="-1"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="5001"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="5">
+							<MostraCardinalidade Valor="0" Card_id="14000"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="createdByUserId" id="5010">
+					<Left Valor="95"/>
+					<Top Valor="118"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>FK Usuario</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="5011"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="5">
+							<MostraCardinalidade Valor="0" Card_id="14010"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="createdAt" id="5020">
+					<Left Valor="95"/>
+					<Top Valor="136"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TIMESTAMP"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="5021"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="5">
+							<MostraCardinalidade Valor="0" Card_id="14020"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="updatedAt" id="5030">
+					<Left Valor="95"/>
+					<Top Valor="154"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TIMESTAMP"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="5031"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="5">
+							<MostraCardinalidade Valor="0" Card_id="14030"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+			</Atributos>
+			<AtributosOcultos/>
+			<Dicionario/>
+			<Nula Valor="0"/>
+			<Observacao/>
+			<Futuro/>
+			<Anexos/>
+			<AutoRelacoes AutoRelacionado="0"/>
+			<Especializacoes ehEsp="0"/>
+		</Entidade>
+		<Entidade nome="Ocorrencia" id="6">
+			<Left Valor="320"/>
+			<Top Valor="400"/>
+			<Width Valor="140"/>
+			<Height Valor="72"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos>
+				<Atributo nome="id" id="6000">
+					<Left Valor="95"/>
+					<Top Valor="100"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>PK</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="-1"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="6001"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="6">
+							<MostraCardinalidade Valor="0" Card_id="15000"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="orderId" id="6010">
+					<Left Valor="95"/>
+					<Top Valor="118"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>FK Pedido</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="6011"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="6">
+							<MostraCardinalidade Valor="0" Card_id="15010"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="type" id="6020">
+					<Left Valor="95"/>
+					<Top Valor="136"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="ENUM ocorrencia"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="6021"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="6">
+							<MostraCardinalidade Valor="0" Card_id="15020"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="description" id="6030">
+					<Left Valor="95"/>
+					<Top Valor="154"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="0"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TEXT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="6031"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="6">
+							<MostraCardinalidade Valor="0" Card_id="15030"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+			</Atributos>
+			<AtributosOcultos/>
+			<Dicionario/>
+			<Nula Valor="0"/>
+			<Observacao/>
+			<Futuro/>
+			<Anexos/>
+			<AutoRelacoes AutoRelacionado="0"/>
+			<Especializacoes ehEsp="0"/>
+		</Entidade>
+		<Entidade nome="OcorrenciaRegistro" id="7">
+			<Left Valor="600"/>
+			<Top Valor="400"/>
+			<Width Valor="140"/>
+			<Height Valor="72"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos>
+				<Atributo nome="idOcorrencia" id="7000">
+					<Left Valor="95"/>
+					<Top Valor="100"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>FK Ocorrencia.PK</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="-1"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="7001"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="7">
+							<MostraCardinalidade Valor="0" Card_id="16000"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="userId" id="7010">
+					<Left Valor="95"/>
+					<Top Valor="118"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao>FK Usuario</Observacao>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="INT"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="7011"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="7">
+							<MostraCardinalidade Valor="0" Card_id="16010"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+				<Atributo nome="createdAt" id="7020">
+					<Left Valor="95"/>
+					<Top Valor="136"/>
+					<Width Valor="70"/>
+					<Height Valor="16"/>
+					<Fonte default="0">
+						<FonteNome Valor="Tahoma"/>
+						<FonteTamanho Valor="8"/>
+						<FonteEstilo Valor="[]"/>
+						<FonteCor Valor="0"/>
+					</Fonte>
+					<Atributos/>
+					<AtributosOcultos/>
+					<Dicionario/>
+					<Nula Valor="0"/>
+					<Observacao/>
+					<Futuro/>
+					<Anexos/>
+					<MaxCard Valor="1"/>
+					<MinCard Valor="1"/>
+					<Composto Valor="0"/>
+					<Identificador Valor="0"/>
+					<Tipo Valor="TIMESTAMP"/>
+					<Multivalorado Valor="0"/>
+					<Orientacao Valor="3"/>
+					<TamAuto Valor="-1"/>
+					<Desvio Valor="10"/>
+					<BarraID Valor="7021"/>
+					<Ligacoes>
+						<Ligacao Destino_ID="7">
+							<MostraCardinalidade Valor="0" Card_id="16020"/>
+							<Cardinalidades Cardinalidade="4"/>
+							<Orientacao Valor="0"/>
+							<Fraca Valor="0"/>
+						</Ligacao>
+					</Ligacoes>
+				</Atributo>
+			</Atributos>
+			<AtributosOcultos/>
+			<Dicionario/>
+			<Nula Valor="0"/>
+			<Observacao/>
+			<Futuro/>
+			<Anexos/>
+			<AutoRelacoes AutoRelacionado="0"/>
+			<Especializacoes ehEsp="0"/>
+		</Entidade>
+	</Entidades>
+	<Relacoes>
+		<Relacao nome="identifica_perfil" id="500">
+			<Left Valor="120"/>
+			<Top Valor="180"/>
+			<Width Valor="90"/>
+			<Height Valor="44"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos/>
+			<AtributosOcultos/>
+			<Dicionario>Usuario 1:1 PerfilUsuario</Dicionario>
+			<Nula Valor="0"/>
+			<Observacao>Usuario (1,1) — PerfilUsuario (1,1)</Observacao>
+			<Futuro/>
+			<Anexos/>
+			<SetaDirecao Valor="0"/>
+			<Ligacoes>
+				<Ligacao Destino_ID="1">
+					<MostraCardinalidade Valor="-1" Card_id="501"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="501">
+							<Left Valor="200"/>
+							<Top Valor="175"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+				<Ligacao Destino_ID="2">
+					<MostraCardinalidade Valor="-1" Card_id="502"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="502">
+							<Left Valor="200"/>
+							<Top Valor="195"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+			</Ligacoes>
+		</Relacao>
+		<Relacao nome="auditoria_usuario" id="510">
+			<Left Valor="120"/>
+			<Top Valor="360"/>
+			<Width Valor="90"/>
+			<Height Valor="44"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos/>
+			<AtributosOcultos/>
+			<Dicionario>Usuario 1:1 UsuarioAuditoria</Dicionario>
+			<Nula Valor="0"/>
+			<Observacao>Usuario (1,1) — UsuarioAuditoria (1,1)</Observacao>
+			<Futuro/>
+			<Anexos/>
+			<SetaDirecao Valor="0"/>
+			<Ligacoes>
+				<Ligacao Destino_ID="1">
+					<MostraCardinalidade Valor="-1" Card_id="511"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="511">
+							<Left Valor="200"/>
+							<Top Valor="355"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+				<Ligacao Destino_ID="3">
+					<MostraCardinalidade Valor="-1" Card_id="512"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="512">
+							<Left Valor="200"/>
+							<Top Valor="375"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+			</Ligacoes>
+		</Relacao>
+		<Relacao nome="metadados_pedido" id="520">
+			<Left Valor="400"/>
+			<Top Valor="180"/>
+			<Width Valor="90"/>
+			<Height Valor="44"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos/>
+			<AtributosOcultos/>
+			<Dicionario>Pedido 1:1 PedidoMetadados</Dicionario>
+			<Nula Valor="0"/>
+			<Observacao>Pedido (1,1) — PedidoMetadados (1,1)</Observacao>
+			<Futuro/>
+			<Anexos/>
+			<SetaDirecao Valor="0"/>
+			<Ligacoes>
+				<Ligacao Destino_ID="4">
+					<MostraCardinalidade Valor="-1" Card_id="521"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="521">
+							<Left Valor="480"/>
+							<Top Valor="175"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+				<Ligacao Destino_ID="5">
+					<MostraCardinalidade Valor="-1" Card_id="522"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="522">
+							<Left Valor="480"/>
+							<Top Valor="195"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+			</Ligacoes>
+		</Relacao>
+		<Relacao nome="criou_pedido" id="530">
+			<Left Valor="200"/>
+			<Top Valor="120"/>
+			<Width Valor="90"/>
+			<Height Valor="44"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos/>
+			<AtributosOcultos/>
+			<Dicionario>Usuario (0,N) cria metadados do pedido</Dicionario>
+			<Nula Valor="0"/>
+			<Observacao>Usuario (0,N) — PedidoMetadados (1,1)</Observacao>
+			<Futuro/>
+			<Anexos/>
+			<SetaDirecao Valor="0"/>
+			<Ligacoes>
+				<Ligacao Destino_ID="1">
+					<MostraCardinalidade Valor="-1" Card_id="531"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="531">
+							<Left Valor="260"/>
+							<Top Valor="115"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="4"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+				<Ligacao Destino_ID="5">
+					<MostraCardinalidade Valor="-1" Card_id="532"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="532">
+							<Left Valor="260"/>
+							<Top Valor="135"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+			</Ligacoes>
+		</Relacao>
+		<Relacao nome="possui_ocorrencia" id="540">
+			<Left Valor="400"/>
+			<Top Valor="320"/>
+			<Width Valor="90"/>
+			<Height Valor="44"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos/>
+			<AtributosOcultos/>
+			<Dicionario>Pedido (0,N) Ocorrencia (1,1)</Dicionario>
+			<Nula Valor="0"/>
+			<Observacao>Pedido (0,N) — Ocorrencia (1,1)</Observacao>
+			<Futuro/>
+			<Anexos/>
+			<SetaDirecao Valor="0"/>
+			<Ligacoes>
+				<Ligacao Destino_ID="4">
+					<MostraCardinalidade Valor="-1" Card_id="541"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="541">
+							<Left Valor="480"/>
+							<Top Valor="315"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="4"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+				<Ligacao Destino_ID="6">
+					<MostraCardinalidade Valor="-1" Card_id="542"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="542">
+							<Left Valor="480"/>
+							<Top Valor="335"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+			</Ligacoes>
+		</Relacao>
+		<Relacao nome="registro_ocorrencia" id="550">
+			<Left Valor="520"/>
+			<Top Valor="480"/>
+			<Width Valor="90"/>
+			<Height Valor="44"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos/>
+			<AtributosOcultos/>
+			<Dicionario>Ocorrencia 1:1 OcorrenciaRegistro</Dicionario>
+			<Nula Valor="0"/>
+			<Observacao>Ocorrencia (1,1) — OcorrenciaRegistro (1,1)</Observacao>
+			<Futuro/>
+			<Anexos/>
+			<SetaDirecao Valor="0"/>
+			<Ligacoes>
+				<Ligacao Destino_ID="6">
+					<MostraCardinalidade Valor="-1" Card_id="551"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="551">
+							<Left Valor="600"/>
+							<Top Valor="475"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+				<Ligacao Destino_ID="7">
+					<MostraCardinalidade Valor="-1" Card_id="552"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="552">
+							<Left Valor="600"/>
+							<Top Valor="495"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+			</Ligacoes>
+		</Relacao>
+		<Relacao nome="registrou" id="560">
+			<Left Valor="480"/>
+			<Top Valor="320"/>
+			<Width Valor="90"/>
+			<Height Valor="44"/>
+			<Fonte default="0">
+				<FonteNome Valor="Tahoma"/>
+				<FonteTamanho Valor="8"/>
+				<FonteEstilo Valor="[]"/>
+				<FonteCor Valor="0"/>
+			</Fonte>
+			<Atributos/>
+			<AtributosOcultos/>
+			<Dicionario>Usuario (0,N) registra OcorrenciaRegistro (1,1)</Dicionario>
+			<Nula Valor="0"/>
+			<Observacao>Usuario (0,N) — OcorrenciaRegistro (1,1)</Observacao>
+			<Futuro/>
+			<Anexos/>
+			<SetaDirecao Valor="0"/>
+			<Ligacoes>
+				<Ligacao Destino_ID="1">
+					<MostraCardinalidade Valor="-1" Card_id="561"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="561">
+							<Left Valor="540"/>
+							<Top Valor="315"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="4"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+				<Ligacao Destino_ID="7">
+					<MostraCardinalidade Valor="-1" Card_id="562"/>
+					<Cardinalidades Cardinalidade="4">
+						<Cardinalidade nome="" id="562">
+							<Left Valor="540"/>
+							<Top Valor="335"/>
+							<Width Valor="37"/>
+							<Height Valor="20"/>
+							<Fonte default="0">
+								<FonteNome Valor="Tahoma"/>
+								<FonteTamanho Valor="8"/>
+								<FonteEstilo Valor="[]"/>
+								<FonteCor Valor="0"/>
+							</Fonte>
+							<Atributos/>
+							<AtributosOcultos/>
+							<Dicionario/>
+							<Nula Valor="0"/>
+							<Observacao/>
+							<Futuro/>
+							<Anexos/>
+							<Cor Valor="15780518"/>
+							<TamAuto Valor="-1"/>
+							<Tipo Valor="0"/>
+							<TextAlin Valor="0"/>
+							<Card Valor="1"/>
+							<Fixa Valor="0"/>
+							<Ligacoes/>
+						</Cardinalidade>
+					</Cardinalidades>
+					<Orientacao Valor="0"/>
+					<Fraca Valor="0"/>
+				</Ligacao>
+			</Ligacoes>
+		</Relacao>
+	</Relacoes>
+	<EntAssoss/>
+	<Texto/>
+</MER>

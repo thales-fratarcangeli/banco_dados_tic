@@ -1,0 +1,212 @@
+{
+  "diagram_type": "UML Class Diagram",
+  "enums": [
+    {
+      "name": "StatusPedido",
+      "values": [
+        "ENVIADO",
+        "CONFIRMADO",
+        "FINALIZADO",
+        "CANCELADO",
+        "FATURADO"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "name": "Pedido",
+      "attributes": [
+        { "name": "codigo", "type": "String", "visibility": "private" },
+        { "name": "statusAtual", "type": "StatusPedido", "visibility": "private" },
+        { "name": "dataHoraCriacao", "type": "LocalDateTime", "visibility": "private" },
+        { "name": "dataHoraUltimaAtualizacao", "type": "LocalDateTime", "visibility": "private" },
+        { "name": "nomeCliente", "type": "String", "visibility": "private" },
+        { "name": "motivoCancelamento", "type": "String", "visibility": "private" }
+      ],
+      "methods": [
+        { "name": "enviar", "returnType": "void", "parameters": [] },
+        { "name": "confirmar", "returnType": "void", "parameters": [] },
+        { "name": "finalizar", "returnType": "void", "parameters": [] },
+        {
+          "name": "cancelar",
+          "returnType": "void",
+          "parameters": [
+            { "name": "motivo", "type": "String" }
+          ]
+        },
+        { "name": "getStatus", "returnType": "StatusPedido", "parameters": [] }
+      ]
+    },
+    {
+      "name": "PainelKanban",
+      "attributes": [
+        { "name": "pedidos", "type": "List<Pedido>", "visibility": "private" }
+      ],
+      "methods": [
+        {
+          "name": "buscarPorCodigo",
+          "returnType": "Pedido",
+          "parameters": [
+            { "name": "codigo", "type": "String" }
+          ]
+        },
+        {
+          "name": "listarPorStatus",
+          "returnType": "List<Pedido>",
+          "parameters": [
+            { "name": "status", "type": "StatusPedido" }
+          ]
+        },
+        {
+          "name": "contarPorStatus",
+          "returnType": "Map<StatusPedido, Integer>",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "Usuario",
+      "abstract": true,
+      "attributes": [
+        { "name": "nome", "type": "String", "visibility": "protected" },
+        { "name": "setor", "type": "String", "visibility": "protected" }
+      ],
+      "methods": [
+        {
+          "name": "executarAcao",
+          "returnType": "void",
+          "parameters": [
+            { "name": "pedido", "type": "Pedido" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vendedora",
+      "extends": "Usuario",
+      "methods": [
+        {
+          "name": "executarAcao",
+          "returnType": "void",
+          "parameters": [
+            { "name": "pedido", "type": "Pedido" }
+          ]
+        },
+        {
+          "name": "cancelarPedido",
+          "returnType": "void",
+          "parameters": [
+            { "name": "pedido", "type": "Pedido" },
+            { "name": "motivo", "type": "String" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Producao",
+      "extends": "Usuario",
+      "methods": [
+        {
+          "name": "executarAcao",
+          "returnType": "void",
+          "parameters": [
+            { "name": "pedido", "type": "Pedido" }
+          ]
+        },
+        {
+          "name": "finalizarPedido",
+          "returnType": "void",
+          "parameters": [
+            { "name": "pedido", "type": "Pedido" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faturamento",
+      "extends": "Usuario",
+      "methods": [
+        {
+          "name": "executarAcao",
+          "returnType": "void",
+          "parameters": [
+            { "name": "pedido", "type": "Pedido" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RegistroPedido",
+      "attributes": [
+        { "name": "usuario", "type": "Usuario", "visibility": "private" },
+        { "name": "pedido", "type": "Pedido", "visibility": "private" },
+        { "name": "acao", "type": "String", "visibility": "private" },
+        { "name": "dataHora", "type": "LocalDateTime", "visibility": "private" }
+      ],
+      "implements": ["Notificavel"]
+    }
+  ],
+  "interfaces": [
+    {
+      "name": "Notificavel",
+      "methods": [
+        {
+          "name": "notificar",
+          "returnType": "void",
+          "parameters": [
+            { "name": "pedido", "type": "Pedido" }
+          ]
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "type": "aggregation",
+      "from": "PainelKanban",
+      "to": "Pedido",
+      "multiplicity": {
+        "from": "1",
+        "to": "1..*"
+      }
+    },
+    {
+      "type": "composition",
+      "from": "PainelKanban",
+      "to": "Usuario",
+      "multiplicity": {
+        "from": "1",
+        "to": "1"
+      }
+    },
+    {
+      "type": "association",
+      "from": "Usuario",
+      "to": "Pedido",
+      "multiplicity": {
+        "from": "1",
+        "to": "0..*"
+      }
+    },
+    {
+      "type": "inheritance",
+      "from": "Vendedora",
+      "to": "Usuario"
+    },
+    {
+      "type": "inheritance",
+      "from": "Producao",
+      "to": "Usuario"
+    },
+    {
+      "type": "inheritance",
+      "from": "Faturamento",
+      "to": "Usuario"
+    },
+    {
+      "type": "implementation",
+      "from": "RegistroPedido",
+      "to": "Notificavel"
+    }
+  ]
+}

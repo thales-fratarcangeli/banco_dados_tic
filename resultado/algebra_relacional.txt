@@ -1,0 +1,96 @@
+================================================================================
+        ALGEBRA RELACIONAL — banco_dados_tic
+        5 consultas sobre tb_usuario, tb_pedido e tb_ocorrencia
+================================================================================
+
+Legenda de operadores:
+  σ  (sigma)    = Selecao
+  π  (pi)       = Projecao
+  ⋈  (bowtie)   = Juncao natural
+  ⋈θ            = Juncao por condicao (theta-join)
+  ρ  (rho)      = Renomeacao
+  γ  (gama)     = Agrupamento / funcao de agregacao
+  ×  (cross)    = Produto cartesiano
+
+Relacoes base:
+  U = tb_usuario   (id_usuario, open_id, nome, email, login_method, role,
+                     created_at, updated_at, last_signed_in)
+  P = tb_pedido    (id_pedido, codigo, nome_cliente, status,
+                     id_usuario_criador, created_at, updated_at)
+  O = tb_ocorrencia (id_ocorrencia, id_pedido, tipo, descricao,
+                      id_usuario_registro, created_at)
+
+--------------------------------------------------------------------------------
+CONSULTA 1
+Titulo do relatorio: "Pedidos Enviados Aguardando Confirmacao da Producao"
+--------------------------------------------------------------------------------
+
+Objetivo: Listar codigo e nome do cliente de todos os pedidos cujo status
+atual e ENVIADO.
+
+  π codigo, nome_cliente ( σ status='ENVIADO' (P) )
+
+--------------------------------------------------------------------------------
+CONSULTA 2
+Titulo do relatorio: "Relacao de Pedidos com Nome do Usuario Criador"
+--------------------------------------------------------------------------------
+
+Objetivo: Para cada pedido, exibir o codigo do pedido, o nome do cliente,
+o status e o nome do usuario que o criou.
+
+  π codigo, nome_cliente, status, nome (
+      P ⋈ (P.id_usuario_criador = U.id_usuario) U
+  )
+
+--------------------------------------------------------------------------------
+CONSULTA 3
+Titulo do relatorio: "Historico de Ocorrencias do Pedido com Dados do
+                       Responsavel"
+--------------------------------------------------------------------------------
+
+Objetivo: Dado um pedido especifico (ex.: codigo = 'PED-001'), listar todas
+as suas ocorrencias com o tipo, descricao, data e o nome do usuario que
+registrou cada ocorrencia.
+
+  π codigo, tipo, descricao, O.created_at, nome (
+      σ codigo='PED-001' (
+          P ⋈ (P.id_pedido = O.id_pedido) O
+            ⋈ (O.id_usuario_registro = U.id_usuario) U
+      )
+  )
+
+--------------------------------------------------------------------------------
+CONSULTA 4
+Titulo do relatorio: "Quantidade de Pedidos Criados por Usuario"
+--------------------------------------------------------------------------------
+
+Objetivo: Contar quantos pedidos cada usuario criou, exibindo o nome do
+usuario e a quantidade.
+
+  π nome, qtd_pedidos (
+      γ nome ; COUNT(id_pedido) -> qtd_pedidos (
+          U ⋈ (U.id_usuario = P.id_usuario_criador) P
+      )
+  )
+
+--------------------------------------------------------------------------------
+CONSULTA 5
+Titulo do relatorio: "Usuarios Administradores que Ainda Nao Criaram Pedidos"
+--------------------------------------------------------------------------------
+
+Objetivo: Identificar os usuarios com role 'admin' que nao possuem nenhum
+pedido cadastrado em seu nome.
+
+  Admins = σ role='admin' (U)
+
+  AdminsComPedido = π id_usuario (
+      Admins ⋈ (Admins.id_usuario = P.id_usuario_criador) P
+  )
+
+  AdminsSemPedido = π id_usuario (Admins)  −  AdminsComPedido
+
+  π nome, email (
+      Admins ⋈ AdminsSemPedido
+  )
+
+================================================================================
